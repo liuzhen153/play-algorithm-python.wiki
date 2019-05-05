@@ -12,7 +12,7 @@
 
 ## 学习路线
 
-### [算法理论>>](https://github.com/liuzhen153/play-algorithm-python/blob/master/%E7%AE%97%E6%B3%95%E7%90%86%E8%AE%BA.md)
+### [算法理论>>](https://github.com/liuzhen153/play-algorithm-python/wiki/%E7%AE%97%E6%B3%95%E7%90%86%E8%AE%BA)
 
 * 什么是算法
 * 算法和程序的区别
