@@ -11,14 +11,14 @@
 
 ## 学习路线
 
-### [算法理论>>](./算法理论.md)
+### [算法理论>>](https://github.com/liuzhen153/play-algorithm-python/blob/master/%E7%AE%97%E6%B3%95%E7%90%86%E8%AE%BA.md)
 
 * 什么是算法
 * 算法和程序的区别
 * 运行时间的计算和表示
 * 如何选择算法
 
-### [数据结构>>](./数据结构.md)
+### [数据结构>>](https://github.com/liuzhen153/play-algorithm-python/blob/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84.md)
 
 * 什么是数据结构
 * 如何选择数据结构
