@@ -1,1 +1,1 @@
-[开始](https://github.com/liuzhen153/play-algorithm-python) - [下载源代码](https://github.com/liuzhen153/play-algorithm-python/archive/master.zip) - [提问与纠错](https://github.com/liuzhen153/play-algorithm-python/pulls) 
+[开始](https://github.com/liuzhen153/play-algorithm-python/wiki) - [下载源代码](https://github.com/liuzhen153/play-algorithm-python/archive/master.zip) - [提问与纠错](https://github.com/liuzhen153/play-algorithm-python/pulls) 
