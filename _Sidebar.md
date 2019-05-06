@@ -1,10 +1,10 @@
 ## Getting Started
 
-* [Getting Started with Play-algorithm-python](https://github.com/liuzhen153/play-algorithm-python/wiki)
-## References
+* [查看源码](https://github.com/liuzhen153/play-algorithm-python/wiki)
+* [声明](https://github.com/liuzhen153/play-algorithm-python#%E5%A3%B0%E6%98%8E)
 * [主要参考](https://github.com/liuzhen153/play-algorithm-python/wiki#%E5%8F%82%E8%80%83%E9%99%84%E5%BD%95)
    
-## [声明](https://github.com/liuzhen153/play-algorithm-python#%E5%A3%B0%E6%98%8E)
+
 
 ## 学习路线
 
