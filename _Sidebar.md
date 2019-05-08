@@ -10,7 +10,7 @@
 
 ### [算法理论>>](https://github.com/liuzhen153/play-algorithm-python/wiki/%E7%AE%97%E6%B3%95%E7%90%86%E8%AE%BA)
 
-### [数据结构>>](https://github.com/liuzhen153/play-algorithm-python/blob/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84.md)
+### [数据结构>>](https://github.com/liuzhen153/play-algorithm-python/wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 ### [算法实现>>](https://github.com/liuzhen153/play-algorithm-python/wiki#%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0)
 
 
