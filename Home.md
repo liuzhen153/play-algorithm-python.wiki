@@ -26,6 +26,9 @@
 * 如何选择数据结构
 * 几种基本的数据结构：链表、数组、栈、堆、队列、哈希、二叉树
 
+#### [Python中的数据结构>>](https://github.com/liuzhen153/play-algorithm-python/wiki/DS-in-Python)
+
+
 ### 算法实现
 
 #### 排序
