@@ -83,3 +83,5 @@
 * 【网站】[The Algorithms - Python](https://github.com/TheAlgorithms/Python)
 * 【网站】[维基百科](https://zh.wikipedia.org)
 * 【网站】[百度百科](https://baike.baidu.com/)
+* 【博客】[SakuraOne](https://www.cnblogs.com/myworld7/p/8449614.html)
+* 【网站】[菜鸟教程](https://www.runoob.com/)
